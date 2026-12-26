@@ -6,7 +6,9 @@ Technical Skills:
 
 Languages: Python, JavaScript , C , C++ 
 Frontend: HTML, CSS, React
+
 Currently Learning: Open-source development, Git workflows, Django
+backend 
 
 Projects:
 
@@ -17,6 +19,8 @@ Current Goals
 Contribute to open-source projects.
 Participate in Google Summer of Code 2027.
 Improve backend engineering and AI/ML skills.
-Connect
+
+Connect:
+
 GitHub: My GitHub Profile
 Email : sunnyyaduvanshi099@gmail.com
