@@ -7,7 +7,7 @@ Technical Skills:
 Languages: Python, JavaScript , C , C++ 
 Frontend: HTML, CSS, React
 
-Currently Learning: Open-source development, Git workflows, Django
+Currently Learning: Open-source development, Git workflows, Django ,
 backend 
 
 Projects:
@@ -22,5 +22,5 @@ Improve backend engineering and AI/ML skills.
 
 Connect:
 
-GitHub: My GitHub Profile
+GitHub: My GitHub Profile ,
 Email : sunnyyaduvanshi099@gmail.com
