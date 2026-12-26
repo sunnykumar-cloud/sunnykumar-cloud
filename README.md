@@ -1,16 +1,22 @@
-## Hi there 👋
+Hi, I'm Sunny👋
+B.Tech Computer Science Student | Aspiring Open Source Contributor
+I'm a Computer Science student interested in building practical software and contributing to open-source projects.
 
-<!--
-**sunnykumar-cloud/sunnykumar-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical Skills:
 
-Here are some ideas to get you started:
+Languages: Python, JavaScript , C , C++ 
+Frontend: HTML, CSS, React
+Currently Learning: Open-source development, Git workflows, Django
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects:
+
+CareerOS: AI-powered career roadmap generator built with FastAPI, Gemini AI and MySQL.
+Currency Converter: A simple currency conversion project.
+BHOO-KAVACH: AI based landslide early prediction system
+Current Goals
+Contribute to open-source projects.
+Participate in Google Summer of Code 2027.
+Improve backend engineering and AI/ML skills.
+Connect
+GitHub: My GitHub Profile
+Email : sunnyyaduvanshi099@gmail.com
